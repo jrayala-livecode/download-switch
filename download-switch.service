@@ -1,0 +1,8 @@
+[Unit]
+Description=Pause stalled movie downloads and ask Radarr for another release
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/download-switch
+EnvironmentFile=%h/download-switch/.env
+ExecStart=/usr/bin/python3 %h/download-switch/switch.py
